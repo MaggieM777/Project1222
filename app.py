@@ -14,7 +14,7 @@ bad_ingredients = [
     "aspartame", "monosodium glutamate",
     "hydrogenated", "preservative",
     "colorant", "artificial flavor",
-    "палмово масло", "глутамат", "консерванти"
+    "палмово масло", "глутамат", "Консерванти"
 ]
 
 # 🧠 OCR reader (зарежда се веднъж)
